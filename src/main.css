@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.task{
+    font-size: 32px;
+    color: #fff;
+    font-weight: 600;
+    font-family: Playwrite;
+    text-transform: capitalize;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
